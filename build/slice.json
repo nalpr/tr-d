@@ -1,0 +1,138 @@
+{
+ "profile": "PrusaSlicer 2.9.2, 0.4 nozzle, 0.2 mm layers, 3 perimeters, 4 top/bottom, 15% infill, PLA 1.24 g/cm3, perimeters 100 / external 60 / infill 150 / solid 120 mm/s, 12 mm3/s max flow",
+ "parts": {
+  "chip-print": {
+   "time": "9m 48s",
+   "grams": 0.92,
+   "bridge_blocks": 1,
+   "auto_support_extrusions": 0,
+   "auto_support_max_z": 0.0
+  },
+  "div-cudivi": {
+   "time": "13m 19s",
+   "grams": 2.27,
+   "bridge_blocks": 2,
+   "auto_support_extrusions": 50,
+   "auto_support_max_z": 0.2
+  },
+  "div-de": {
+   "time": "18m 4s",
+   "grams": 2.98,
+   "bridge_blocks": 2,
+   "auto_support_extrusions": 153,
+   "auto_support_max_z": 1.4
+  },
+  "div-dedivi": {
+   "time": "31m 17s",
+   "grams": 3.37,
+   "bridge_blocks": 3,
+   "auto_support_extrusions": 296,
+   "auto_support_max_z": 1.4
+  },
+  "div-divis": {
+   "time": "16m 40s",
+   "grams": 3.53,
+   "bridge_blocks": 4,
+   "auto_support_extrusions": 37,
+   "auto_support_max_z": 0.2
+  },
+  "div-lodivi": {
+   "time": "12m 30s",
+   "grams": 2.32,
+   "bridge_blocks": 2,
+   "auto_support_extrusions": 468,
+   "auto_support_max_z": 1.6
+  },
+  "div-odivi-carrier": {
+   "time": "12m 34s",
+   "grams": 2.63,
+   "bridge_blocks": 3,
+   "auto_support_extrusions": 61,
+   "auto_support_max_z": 0.2
+  },
+  "div-odivi": {
+   "time": "19m 32s",
+   "grams": 3.24,
+   "bridge_blocks": 7,
+   "auto_support_extrusions": 55,
+   "auto_support_max_z": 0.2
+  },
+  "div-tidivi": {
+   "time": "18m 43s",
+   "grams": 4.46,
+   "bridge_blocks": 2,
+   "auto_support_extrusions": 149,
+   "auto_support_max_z": 1.4
+  },
+  "frame": {
+   "time": "21m 50s",
+   "grams": 9.23,
+   "bridge_blocks": 0,
+   "auto_support_extrusions": 0,
+   "auto_support_max_z": 0.0
+  },
+  "plate-forge-skin": {
+   "time": "31m 15s",
+   "grams": 8.04,
+   "bridge_blocks": 6,
+   "auto_support_extrusions": 0,
+   "auto_support_max_z": 0.0
+  },
+  "plate-forge-slab": {
+   "time": "1h 11m 41s",
+   "grams": 24.25,
+   "bridge_blocks": 0,
+   "auto_support_extrusions": 0,
+   "auto_support_max_z": 0.0
+  },
+  "plate-reshape-allowed-skin": {
+   "time": "38m 6s",
+   "grams": 8.42,
+   "bridge_blocks": 4,
+   "auto_support_extrusions": 0,
+   "auto_support_max_z": 0.0
+  },
+  "plate-reshape-allowed-slab": {
+   "time": "1h 11m 41s",
+   "grams": 24.25,
+   "bridge_blocks": 0,
+   "auto_support_extrusions": 0,
+   "auto_support_max_z": 0.0
+  },
+  "plate-reshape-refused-skin": {
+   "time": "36m 0s",
+   "grams": 7.86,
+   "bridge_blocks": 4,
+   "auto_support_extrusions": 0,
+   "auto_support_max_z": 0.0
+  },
+  "plate-reshape-refused-slab": {
+   "time": "1h 11m 41s",
+   "grams": 24.25,
+   "bridge_blocks": 0,
+   "auto_support_extrusions": 0,
+   "auto_support_max_z": 0.0
+  },
+  "plate-ring-skin": {
+   "time": "36m 32s",
+   "grams": 8.05,
+   "bridge_blocks": 4,
+   "auto_support_extrusions": 0,
+   "auto_support_max_z": 0.0
+  },
+  "plate-ring-slab": {
+   "time": "1h 11m 41s",
+   "grams": 24.25,
+   "bridge_blocks": 0,
+   "auto_support_extrusions": 0,
+   "auto_support_max_z": 0.0
+  },
+  "token-spark": {
+   "time": "1m 39s",
+   "grams": 0.21,
+   "bridge_blocks": 0,
+   "auto_support_extrusions": 0,
+   "auto_support_max_z": 0.0
+  }
+ }
+}

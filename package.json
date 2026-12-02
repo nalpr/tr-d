@@ -1,0 +1,16 @@
+{
+  "name": "tr-d",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "derive": "bun ./tools/derive.ts",
+    "cad": "freecadcmd freecad/build.py",
+    "all": "bun run derive && bun run cad && python3 tools/verify.py && python3 tools/render.py"
+  },
+  "dependencies": {
+    "@xstate/effect": "1.0.0-beta.3",
+    "effect": "4.1.7",
+    "xstate": "6.0.0-beta.6"
+  },
+  "devDependencies": { "@types/bun": "1.4.5", "typescript": "7.0.2" }
+}

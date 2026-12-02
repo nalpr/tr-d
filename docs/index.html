@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tr-d: the 3D-printed Troy 3</title>
+<style>
+:root{color-scheme:dark}body{margin:0;background:#0b0d12;color:#e6e8ee;font:16px/1.55 ui-monospace,Menlo,Consolas,monospace}
+main{max-width:980px;margin:0 auto;padding:32px 20px 80px}h1{font-size:2.6rem;margin:.2em 0;color:#9be31a}h2{color:#9be31a;margin-top:2.2em;font-size:1.15rem;text-transform:uppercase;letter-spacing:.08em}
+a{color:#2f7de1}img{max-width:100%;border-radius:10px;background:#0b0d12}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.g figure{margin:0;text-align:center;font-size:.8rem;color:#9aa3b5}table{border-collapse:collapse;width:100%;font-size:.88rem}td,th{border-bottom:1px solid #232938;padding:6px 8px;text-align:left}
+.sw{display:inline-block;width:.9em;height:.9em;border-radius:3px;vertical-align:-.1em;margin-right:.4em}code{background:#161a24;padding:1px 5px;border-radius:4px}.dl a{display:inline-block;margin:0 12px 8px 0}
+</style></head><body><main>
+<h1>tr-d</h1>
+<p><em>Different instincts. Same direction.</em><br>The 3D-printed <a href="https://nalpr.github.io/troy-3/">Troy 3</a>: a 156&nbsp;mm tabletop game, eight one-colour supportless divs, drawn in FreeCAD from the same <a href="https://github.com/nalpr/final-beast">final-beast</a> World that runs Troy 3. Small. Nothing printed yet: sizes, fit and times are verified by meshes and slicer estimates.</p>
+<img src="img/01-hero-ring-assembled.png" alt="Assembled RING plate">
+<h2>The laws, in your hands</h2>
+<img src="img/03-reshape-trio.png" alt="Base, allowed and refused reshape plates">
+<p>Swap plates. The <b>lime</b> plate is a reshape the engine <i>accepted</i>: DeDiVi's bridge stays 18.334&nbsp;mm and the family re-seats. The <b>red</b> plate is the one the engine <i>refused</i> (<code>relationship</code>): its pegs sit 16.05&nbsp;mm apart, DeDiVi will not seat. Touching is not belonging: De rests loose on the limbo pad, he belongs only when his keyed base drops on its seat (0.30&nbsp;mm clearance).</p>
+<img src="img/04-forge-first-carry-blocked.png" alt="Forge: blocked by De"><img src="img/05-forge-second-carry-arrived.png" alt="Forge: arrived">
+<p>FORGE: the carrier stops against De at −10.0&nbsp;mm (real Rapier). Move De to the bay and it reaches the dock at 48.0&nbsp;mm, chip in the slot.</p>
+<h2>The divs</h2><img src="img/07-divs-lineup.png" alt="The divs">
+<div class="g">
+<figure><img src="img/pieces/lodivi.png"><span class="sw" style="background:#e0245e"></span>LODiVi</figure><figure><img src="img/pieces/tidivi.png"><span class="sw" style="background:#2f7de1"></span>TiDiVi</figure>
+<figure><img src="img/pieces/dedivi.png"><span class="sw" style="background:#7b3fc4"></span>DeDiVi</figure><figure><img src="img/pieces/odivi.png"><span class="sw" style="background:#f08a24"></span>oDiVi</figure>
+<figure><img src="img/pieces/odivi-carrier.png"><span class="sw" style="background:#4c9a2a"></span>ODiVi (carrier)</figure><figure><img src="img/pieces/cudivi.png"><span class="sw" style="background:#17b5b0"></span>cudivi</figure>
+<figure><img src="img/pieces/de.png"><span class="sw" style="background:#e4cfa3"></span>De</figure><figure><img src="img/pieces/divis.png"><span class="sw" style="background:#e8e8ee"></span>DiViS</figure></div>
+<h2>Exploded</h2><img src="img/06-exploded.png" alt="Exploded">
+<h2>Print it</h2>
+<table><tr><th>Bed</th><th>Job</th><th>Est. (PrusaSlicer)</th></tr>
+<tr><td>1</td><td>frame 162.4&times;162.4&times;4.4</td><td>22 min · 9 g</td></tr>
+<tr><td>2–5</td><td>plates RING / ALLOWED / REFUSED / FORGE, 156&times;156 (slab + colour skin)</td><td>~1h50 · 32 g each</td></tr>
+<tr><td>6</td><td>8 divs + chip + spark, 12–42 mm tall</td><td>~2h35 · 26 g</td></tr></table>
+<p>220 mm bed, 0.4 nozzle, 0.2 layers, <b>no supports</b> (no overhang past 45°, pockets bridge 1.8&nbsp;mm), seat clearance 0.30&nbsp;mm, frame clearance 0.40&nbsp;mm. Whole set about 10 h and 165 g; minimal playable set (frame + RING + pieces) about 4½ h and 67 g.</p>
+<div class="g"><figure><a href="img/bed-2-plate-ring-topdown.png"><img src="img/bed-2-plate-ring-topdown.png"></a>bed 2 as printed</figure><figure><img src="img/bed-5-plate-forge-topdown.png">bed 5</figure><figure><img src="img/bed-6-divs-and-tokens-topdown.png">bed 6</figure></div>
+<p class="dl"><a href="files/bed-1-frame.3mf">bed-1 frame.3mf</a><a href="files/bed-2-plate-ring.3mf">bed-2 ring.3mf</a><a href="files/bed-3-plate-reshape-allowed.3mf">bed-3 allowed.3mf</a><a href="files/bed-4-plate-reshape-refused.3mf">bed-4 refused.3mf</a><a href="files/bed-5-plate-forge.3mf">bed-5 forge.3mf</a><a href="files/bed-6-divs-and-tokens.3mf">bed-6 divs.3mf</a><br><a href="files/tr-d-stl.zip">all STL</a><a href="files/tr-d-3mf-per-part.zip">all 3MF per part</a><a href="files/tr-d.FCStd">tr-d.FCStd (FreeCAD, parametric)</a></p>
+<h2>Docs</h2>
+<p><a href="https://github.com/nalpr/tr-d/blob/main/PRINT-GUIDE.md">Print guide</a> · <a href="https://github.com/nalpr/tr-d/blob/main/RULES.md">Rules</a> · <a href="https://github.com/nalpr/tr-d/blob/main/ENGINE-USE.md">How final-beast is used</a> · <a href="https://github.com/nalpr/tr-d/blob/main/FRICTION.md">What is soft</a> · <a href="https://github.com/nalpr/tr-d">Repo</a></p>
+<p>Regenerate everything: <code>bun run derive &amp;&amp; freecadcmd freecad/build.py &amp;&amp; python3 tools/verify.py</code>.</p>
+</main></body></html>

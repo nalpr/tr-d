@@ -1,0 +1,88 @@
+/home/box/.local/lib/python3.13/site-packages/trimesh/triangles.py:302: RuntimeWarning: invalid value encountered in divide
+  center_mass = integrated[1:4] / volume
+/home/box/.local/lib/python3.13/site-packages/trimesh/triangles.py:302: RuntimeWarning: divide by zero encountered in divide
+  center_mass = integrated[1:4] / volume
+== meshes (trimesh + FreeCAD Mesh + PrusaSlicer)
+PASS frame                          watertight=True winding=True vol=   7482.0 bodies=1 selfint=False nonmanifold=False
+PASS frame                          supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.0 mm (the bridged key pocket)
+PASS plate-ring-slab                watertight=True winding=True vol=  19468.8 bodies=1 selfint=False nonmanifold=False
+PASS plate-ring-slab                supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.0 mm (the bridged key pocket)
+PASS plate-ring-skin                watertight=True winding=True vol=   6458.6 bodies=3 selfint=False nonmanifold=False
+PASS plate-ring-skin                supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.0 mm (the bridged key pocket)
+PASS plate-reshape-allowed-slab     watertight=True winding=True vol=  19468.8 bodies=1 selfint=False nonmanifold=False
+PASS plate-reshape-allowed-slab     supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.0 mm (the bridged key pocket)
+PASS plate-reshape-allowed-skin     watertight=True winding=True vol=   6762.4 bodies=3 selfint=False nonmanifold=False
+PASS plate-reshape-allowed-skin     supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.0 mm (the bridged key pocket)
+PASS plate-reshape-refused-slab     watertight=True winding=True vol=  19468.8 bodies=1 selfint=False nonmanifold=False
+PASS plate-reshape-refused-slab     supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.0 mm (the bridged key pocket)
+PASS plate-reshape-refused-skin     watertight=True winding=True vol=   6309.3 bodies=3 selfint=False nonmanifold=False
+PASS plate-reshape-refused-skin     supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.0 mm (the bridged key pocket)
+PASS plate-forge-slab               watertight=True winding=True vol=  19468.8 bodies=1 selfint=False nonmanifold=False
+PASS plate-forge-slab               supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.0 mm (the bridged key pocket)
+PASS plate-forge-skin               watertight=True winding=True vol=   7849.4 bodies=2 selfint=False nonmanifold=False
+PASS plate-forge-skin               supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.0 mm (the bridged key pocket)
+PASS div-lodivi                     watertight=True winding=True vol=   3548.6 bodies=1 selfint=False nonmanifold=False
+PASS div-lodivi                     supportless: slicer's auto-support (45 deg) only ever wants material at z <= 1.6 mm (the bridged key pocket)
+PASS div-tidivi                     watertight=True winding=True vol=   8277.6 bodies=1 selfint=False nonmanifold=False
+PASS div-tidivi                     supportless: slicer's auto-support (45 deg) only ever wants material at z <= 1.4 mm (the bridged key pocket)
+PASS div-odivi                      watertight=True winding=True vol=   3449.2 bodies=1 selfint=False nonmanifold=False
+PASS div-odivi                      supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.2 mm (the bridged key pocket)
+PASS div-odivi-carrier              watertight=True winding=True vol=   4310.2 bodies=1 selfint=False nonmanifold=False
+PASS div-odivi-carrier              supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.2 mm (the bridged key pocket)
+PASS div-cudivi                     watertight=True winding=True vol=   3132.0 bodies=1 selfint=False nonmanifold=False
+PASS div-cudivi                     supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.2 mm (the bridged key pocket)
+PASS div-de                         watertight=True winding=True vol=   4684.4 bodies=1 selfint=False nonmanifold=False
+PASS div-de                         supportless: slicer's auto-support (45 deg) only ever wants material at z <= 1.4 mm (the bridged key pocket)
+PASS div-divis                      watertight=True winding=True vol=   5788.1 bodies=1 selfint=False nonmanifold=False
+PASS div-divis                      supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.2 mm (the bridged key pocket)
+PASS div-dedivi                     watertight=True winding=True vol=   2641.1 bodies=1 selfint=False nonmanifold=False
+PASS div-dedivi                     supportless: slicer's auto-support (45 deg) only ever wants material at z <= 1.4 mm (the bridged key pocket)
+PASS chip-print                     watertight=True winding=True vol=    721.7 bodies=1 selfint=False nonmanifold=False
+PASS chip-print                     supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.0 mm (the bridged key pocket)
+PASS token-spark                    watertight=True winding=True vol=    159.1 bodies=1 selfint=False nonmanifold=False
+PASS token-spark                    supportless: slicer's auto-support (45 deg) only ever wants material at z <= 0.0 mm (the bridged key pocket)
+== fit (boolean interference with manifold3d, after placing each piece on its seat)
+PASS ring             tidivi         seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS ring             lodivi         seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS ring             odivi          seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS ring             cudivi         seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS ring             divis          seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS ring             de             seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS ring             odivi-carrier  seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS ring             dedivi seats: overlap 0.000 mm3, free at 0.25 mm, chord 18.334 mm
+PASS reshape-allowed  tidivi         seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-allowed  lodivi         seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-allowed  odivi          seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-allowed  cudivi         seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-allowed  divis          seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-allowed  de             seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-allowed  odivi-carrier  seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-allowed  dedivi seats: overlap 0.000 mm3, free at 0.25 mm, chord 18.334 mm
+PASS reshape-refused  tidivi         seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-refused  lodivi         seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-refused  odivi          seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-refused  cudivi         seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-refused  divis          seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-refused  de             seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-refused  odivi-carrier  seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS reshape-refused  dedivi REFUSED: best-fit placement (centred, chord-aligned) collides, overlap 9.94 mm3; bridge is 18.334 mm, bosses are 16.051 mm apart
+PASS forge            odivi-carrier  seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS forge            de             seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS forge            de             seats: overlap 0.000 mm3, free at 0.25 mm, blocked at 0.50 mm
+PASS frame holds plate ring: overlap 0.000 mm3, clearance per side 0.40 mm (stated 0.4)
+PASS frame holds plate reshape-allowed: overlap 0.000 mm3, clearance per side 0.40 mm (stated 0.4)
+PASS frame holds plate reshape-refused: overlap 0.000 mm3, clearance per side 0.40 mm (stated 0.4)
+PASS frame holds plate forge: overlap 0.000 mm3, clearance per side 0.40 mm (stated 0.4)
+PASS chip drops into the dock slot on the forge plate: overlap 0.000 mm3
+== keys: can a div sit on another div's seat? (2D: boss must fit inside the pocket at some rotation)
+WARN 5 cross-seatings are LOOSE-possible (pocket swallows a smaller boss; it will not lock, wobbles): [('lodivi', 'divis'), ('lodivi', 'odivi-carrier'), ('tidivi', 'odivi'), ('tidivi', 'divis'), ('tidivi', 'odivi-carrier')]
+== laws
+PASS allowed reshape keeps DeDiVi's chord (18.334 == 18.334 mm) and the ENGINE accepted it
+PASS refused reshape changes the chord by 2.28 mm (> 2 x 0.3 clearance) and the ENGINE refused it (relationship)
+PASS engine: touching De to the seat adds no joint; an explicit attach adds exactly one
+PASS engine: first carry stops at x=-10.0016 mm, exactly collider radii 8.8+9.200000000000001 = 18.0 mm from De
+PASS engine: obstruction carrier×de then carrier×shelf (De moved to the bay)
+PASS lane inner width 19.2 mm < carrier + De side by side (36.0 mm): the carrier cannot pass De in the lane
+   carrier meets De at x = -10.0016 (engine circles: -10.0016 )
+
+FAILS: 0

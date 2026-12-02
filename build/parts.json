@@ -1,0 +1,620 @@
+{
+ "parts": {
+  "frame": {
+   "zmin_model": 0.0,
+   "color": "#1c1f26",
+   "group": "frame",
+   "note": "open frame: one plate sits inside it, swap plates by the finger notches",
+   "volume_mm3": 7482.05,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    162.4,
+    162.4,
+    4.4
+   ],
+   "facets": 64,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "plate-ring-slab": {
+   "zmin_model": 0.0,
+   "color": "#1c1f26",
+   "group": "plate-ring",
+   "note": "charcoal base layer, 0.8 mm",
+   "volume_mm3": 19468.8,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    156.0,
+    156.0,
+    0.8
+   ],
+   "facets": 12,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "plate-ring-skin": {
+   "zmin_model": 0.8,
+   "color": "#e8e8ee",
+   "group": "plate-ring",
+   "note": "colour layer 0.6 mm + seat bosses (change filament at layer 5 of 0.2)",
+   "volume_mm3": 6458.62,
+   "valid": true,
+   "closed": true,
+   "solids": 3,
+   "bbox_mm": [
+    126.0,
+    126.0,
+    2.0
+   ],
+   "facets": 8586,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "plate-reshape-allowed-slab": {
+   "zmin_model": 0.0,
+   "color": "#1c1f26",
+   "group": "plate-reshape-allowed",
+   "note": "charcoal base layer, 0.8 mm",
+   "volume_mm3": 19468.8,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    156.0,
+    156.0,
+    0.8
+   ],
+   "facets": 12,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "plate-reshape-allowed-skin": {
+   "zmin_model": 0.8,
+   "color": "#9be31a",
+   "group": "plate-reshape-allowed",
+   "note": "colour layer 0.6 mm + seat bosses (change filament at layer 5 of 0.2)",
+   "volume_mm3": 6762.4,
+   "valid": true,
+   "closed": true,
+   "solids": 3,
+   "bbox_mm": [
+    131.43,
+    130.55,
+    2.0
+   ],
+   "facets": 8462,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "plate-reshape-refused-slab": {
+   "zmin_model": 0.0,
+   "color": "#1c1f26",
+   "group": "plate-reshape-refused",
+   "note": "charcoal base layer, 0.8 mm",
+   "volume_mm3": 19468.8,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    156.0,
+    156.0,
+    0.8
+   ],
+   "facets": 12,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "plate-reshape-refused-skin": {
+   "zmin_model": 0.8,
+   "color": "#e0245e",
+   "group": "plate-reshape-refused",
+   "note": "colour layer 0.6 mm + seat bosses (change filament at layer 5 of 0.2)",
+   "volume_mm3": 6309.29,
+   "valid": true,
+   "closed": true,
+   "solids": 3,
+   "bbox_mm": [
+    126.0,
+    126.96,
+    2.0
+   ],
+   "facets": 8062,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "plate-forge-slab": {
+   "zmin_model": 0.0,
+   "color": "#1c1f26",
+   "group": "plate-forge",
+   "note": "charcoal base layer, 0.8 mm",
+   "volume_mm3": 19468.8,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    156.0,
+    156.0,
+    0.8
+   ],
+   "facets": 12,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "plate-forge-skin": {
+   "zmin_model": 0.8,
+   "color": "#d6249f",
+   "group": "plate-forge",
+   "note": "colour layer + lane ribs + dock + seat bosses",
+   "volume_mm3": 7849.38,
+   "valid": true,
+   "closed": true,
+   "solids": 2,
+   "bbox_mm": [
+    149.4,
+    102.8,
+    4.6
+   ],
+   "facets": 428,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "div-lodivi": {
+   "zmin_model": -0.0,
+   "color": "#e0245e",
+   "group": "divs",
+   "note": "",
+   "volume_mm3": 3548.58,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    22.06,
+    21.72,
+    31.5
+   ],
+   "facets": 256,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "div-tidivi": {
+   "zmin_model": -0.0,
+   "color": "#2f7de1",
+   "group": "divs",
+   "note": "",
+   "volume_mm3": 8277.34,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    22.91,
+    22.91,
+    37.0
+   ],
+   "facets": 658,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "div-odivi": {
+   "zmin_model": -0.0,
+   "color": "#f08a24",
+   "group": "divs",
+   "note": "",
+   "volume_mm3": 3449.19,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    14.42,
+    14.42,
+    34.0
+   ],
+   "facets": 212,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "div-odivi-carrier": {
+   "zmin_model": -0.0,
+   "color": "#4c9a2a",
+   "group": "divs",
+   "note": "",
+   "volume_mm3": 4310.22,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    20.4,
+    19.4,
+    19.0
+   ],
+   "facets": 424,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "div-cudivi": {
+   "zmin_model": -0.0,
+   "color": "#17b5b0",
+   "group": "divs",
+   "note": "",
+   "volume_mm3": 3131.99,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    29.6,
+    18.13,
+    33.0
+   ],
+   "facets": 144,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "div-de": {
+   "zmin_model": -0.0,
+   "color": "#e4cfa3",
+   "group": "divs",
+   "note": "",
+   "volume_mm3": 4684.4,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    19.98,
+    18.46,
+    38.9
+   ],
+   "facets": 240,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "div-divis": {
+   "zmin_model": -0.0,
+   "color": "#e8e8ee",
+   "group": "divs",
+   "note": "",
+   "volume_mm3": 5787.86,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    19.2,
+    16.63,
+    33.0
+   ],
+   "facets": 584,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "div-dedivi": {
+   "zmin_model": -0.0,
+   "color": "#7b3fc4",
+   "group": "divs",
+   "note": "pegs 18.334 mm apart (the engine's chord)",
+   "volume_mm3": 2641.06,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    28.33,
+    12.4,
+    42.0
+   ],
+   "facets": 2296,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "chip-print": {
+   "zmin_model": 0.0,
+   "color": "#f2b705",
+   "group": "tokens",
+   "note": "print foot-up",
+   "volume_mm3": 721.65,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    12.4,
+    4.6,
+    18.2
+   ],
+   "facets": 52,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  },
+  "token-spark": {
+   "zmin_model": 0.0,
+   "color": "#f2b705",
+   "group": "tokens",
+   "note": "",
+   "volume_mm3": 159.1,
+   "valid": true,
+   "closed": true,
+   "solids": 1,
+   "bbox_mm": [
+    15.0,
+    15.0,
+    3.0
+   ],
+   "facets": 28,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "fc_invalid_neighbourhood": false,
+   "fc_solid": true
+  }
+ },
+ "assembly": [
+  {
+   "plate": "ring",
+   "seats": [
+    {
+     "div": "tidivi",
+     "x": 37.5,
+     "y": 37.5,
+     "heading": 44.99999999833248,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "lodivi",
+     "x": 50,
+     "y": 0,
+     "heading": 0.0,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "odivi",
+     "x": 37.5,
+     "y": -37.5,
+     "heading": -44.99999999833248,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "cudivi",
+     "x": 0,
+     "y": -50,
+     "heading": -90.0,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "divis",
+     "x": -37.5,
+     "y": -37.5,
+     "heading": -135.00000000166753,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "de",
+     "x": -50,
+     "y": 0,
+     "heading": 180.0,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "odivi-carrier",
+     "x": -37.5,
+     "y": 37.5,
+     "heading": 134.99999999833247,
+     "z": 1.4,
+     "bay": false
+    }
+   ],
+   "lock": {
+    "x": 14.200849999999999,
+    "y": 48.1339,
+    "heading": -10.836837721668207,
+    "chord": 18.33385547586759
+   }
+  },
+  {
+   "plate": "reshape-allowed",
+   "seats": [
+    {
+     "div": "tidivi",
+     "x": 38.8455,
+     "y": 36.0779,
+     "heading": 41.83182439500108,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "lodivi",
+     "x": 51.006,
+     "y": -3.7843,
+     "heading": 13.908037197855514,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "odivi",
+     "x": 44.7316,
+     "y": -43.6769,
+     "heading": -49.26363200572079,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "cudivi",
+     "x": 3.9051,
+     "y": -50.5322,
+     "heading": -97.00088719971073,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "divis",
+     "x": -32.6922,
+     "y": -30.2775,
+     "heading": -136.4385812142938,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "de",
+     "x": -50.9166,
+     "y": 7.2985,
+     "heading": -174.42197170107568,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "odivi-carrier",
+     "x": -40.8923,
+     "y": 46.9633,
+     "heading": 129.607178474397,
+     "z": 1.4,
+     "bay": false
+    }
+   ],
+   "lock": {
+    "x": 14.200849999999999,
+    "y": 48.1339,
+    "heading": -10.836837721668207,
+    "chord": 18.33385547586759
+   }
+  },
+  {
+   "plate": "reshape-refused",
+   "seats": [
+    {
+     "div": "tidivi",
+     "x": 16.7164,
+     "y": 26.243,
+     "heading": 50.37922735382649,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "lodivi",
+     "x": 48.7691,
+     "y": 0.9402,
+     "heading": 52.60423312592058,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "odivi",
+     "x": 38.3958,
+     "y": -36.5709,
+     "heading": -42.909660608185355,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "cudivi",
+     "x": 1.0326,
+     "y": -49.9946,
+     "heading": -89.39907780735031,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "divis",
+     "x": -36.9464,
+     "y": -38.0416,
+     "heading": -133.74526201516974,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "de",
+     "x": -49.9987,
+     "y": -0.5163,
+     "heading": -179.70187771022313,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "odivi-carrier",
+     "x": -37.6819,
+     "y": 37.3168,
+     "heading": 135.41833516109688,
+     "z": 1.4,
+     "bay": false
+    }
+   ],
+   "lock": {
+    "x": -0.7058499999999999,
+    "y": 44.23835,
+    "heading": -56.90922414912542,
+    "chord": 16.050601200578132
+   }
+  },
+  {
+   "plate": "forge",
+   "seats": [
+    {
+     "div": "odivi-carrier",
+     "x": -60,
+     "y": -8,
+     "heading": 0.0,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "de",
+     "x": 8,
+     "y": -8,
+     "heading": 180.0,
+     "z": 1.4,
+     "bay": false
+    },
+    {
+     "div": "de",
+     "x": 8,
+     "y": -42,
+     "heading": 180.0,
+     "z": 1.4,
+     "bay": true
+    }
+   ],
+   "lock": null
+  }
+ ],
+ "zp": 1.4,
+ "floor": 0.0,
+ "seconds": 29.2
+}

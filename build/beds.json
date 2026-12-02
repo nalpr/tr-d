@@ -1,0 +1,280 @@
+{
+ "bed-1-frame": [
+  {
+   "name": "frame",
+   "color": "#1c1f26",
+   "min": [
+    28.8,
+    28.8,
+    0.0
+   ],
+   "max": [
+    191.2,
+    191.2,
+    4.4
+   ]
+  }
+ ],
+ "bed-2-plate-ring": [
+  {
+   "name": "plate-ring-slab",
+   "color": "#1c1f26",
+   "min": [
+    32.0,
+    32.0,
+    0.0
+   ],
+   "max": [
+    188.0,
+    188.0,
+    0.8
+   ]
+  },
+  {
+   "name": "plate-ring-skin",
+   "color": "#e8e8ee",
+   "min": [
+    47.0,
+    47.0,
+    0.8
+   ],
+   "max": [
+    173.0,
+    173.0,
+    2.8
+   ]
+  }
+ ],
+ "bed-3-plate-reshape-allowed": [
+  {
+   "name": "plate-reshape-allowed-slab",
+   "color": "#1c1f26",
+   "min": [
+    32.0,
+    32.0,
+    0.0
+   ],
+   "max": [
+    188.0,
+    188.0,
+    0.8
+   ]
+  },
+  {
+   "name": "plate-reshape-allowed-skin",
+   "color": "#9be31a",
+   "min": [
+    45.57,
+    45.57,
+    0.8
+   ],
+   "max": [
+    177.0,
+    176.12,
+    2.8
+   ]
+  }
+ ],
+ "bed-4-plate-reshape-refused": [
+  {
+   "name": "plate-reshape-refused-slab",
+   "color": "#1c1f26",
+   "min": [
+    32.0,
+    32.0,
+    0.0
+   ],
+   "max": [
+    188.0,
+    188.0,
+    0.8
+   ]
+  },
+  {
+   "name": "plate-reshape-refused-skin",
+   "color": "#e0245e",
+   "min": [
+    47.0,
+    47.0,
+    0.8
+   ],
+   "max": [
+    173.0,
+    173.96,
+    2.8
+   ]
+  }
+ ],
+ "bed-5-plate-forge": [
+  {
+   "name": "plate-forge-slab",
+   "color": "#1c1f26",
+   "min": [
+    32.0,
+    32.0,
+    0.0
+   ],
+   "max": [
+    188.0,
+    188.0,
+    0.8
+   ]
+  },
+  {
+   "name": "plate-forge-skin",
+   "color": "#d6249f",
+   "min": [
+    35.8,
+    55.2,
+    0.8
+   ],
+   "max": [
+    185.2,
+    158.0,
+    5.4
+   ]
+  }
+ ],
+ "bed-6-divs-and-tokens": [
+  {
+   "name": "div-tidivi",
+   "color": "#2f7de1",
+   "min": [
+    12.0,
+    12.0,
+    0.0
+   ],
+   "max": [
+    34.91,
+    34.91,
+    37.0
+   ]
+  },
+  {
+   "name": "div-lodivi",
+   "color": "#e0245e",
+   "min": [
+    40.91,
+    12.0,
+    0.0
+   ],
+   "max": [
+    62.97,
+    33.72,
+    31.5
+   ]
+  },
+  {
+   "name": "div-dedivi",
+   "color": "#7b3fc4",
+   "min": [
+    68.97,
+    12.0,
+    0.0
+   ],
+   "max": [
+    97.31,
+    24.4,
+    42.0
+   ]
+  },
+  {
+   "name": "div-cudivi",
+   "color": "#17b5b0",
+   "min": [
+    103.31,
+    12.0,
+    0.0
+   ],
+   "max": [
+    132.91,
+    30.13,
+    33.0
+   ]
+  },
+  {
+   "name": "div-de",
+   "color": "#e4cfa3",
+   "min": [
+    138.91,
+    12.0,
+    0.0
+   ],
+   "max": [
+    158.89,
+    30.46,
+    38.9
+   ]
+  },
+  {
+   "name": "div-odivi",
+   "color": "#f08a24",
+   "min": [
+    164.89,
+    12.0,
+    0.0
+   ],
+   "max": [
+    179.31,
+    26.42,
+    34.0
+   ]
+  },
+  {
+   "name": "div-odivi-carrier",
+   "color": "#4c9a2a",
+   "min": [
+    185.31,
+    12.0,
+    0.0
+   ],
+   "max": [
+    205.71,
+    31.4,
+    19.0
+   ]
+  },
+  {
+   "name": "div-divis",
+   "color": "#e8e8ee",
+   "min": [
+    12.0,
+    40.91,
+    0.0
+   ],
+   "max": [
+    31.2,
+    57.54,
+    33.0
+   ]
+  },
+  {
+   "name": "chip-print",
+   "color": "#f2b705",
+   "min": [
+    37.2,
+    40.91,
+    0.0
+   ],
+   "max": [
+    49.6,
+    45.51,
+    18.2
+   ]
+  },
+  {
+   "name": "token-spark",
+   "color": "#f2b705",
+   "min": [
+    55.6,
+    40.91,
+    0.0
+   ],
+   "max": [
+    70.6,
+    55.91,
+    3.0
+   ]
+  }
+ ]
+}

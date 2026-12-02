@@ -1,0 +1,109 @@
+{
+ "scale_mm_per_unit": 0.2,
+ "reshape": {
+  "allowed": {
+   "1": {
+    "x": 335,
+    "y": 300
+   },
+   "2": {
+    "x": -190,
+    "y": 190
+   },
+   "3": {
+    "x": -300,
+    "y": -330
+   }
+  },
+  "refused": {
+   "0": {
+    "x": -130,
+    "y": -290
+   }
+  }
+ },
+ "plate": {
+  "size": 156.0,
+  "slab": 0.8,
+  "skin": 0.6
+ },
+ "tray": {
+  "clearance": 0.4,
+  "wall": 2.8,
+  "floor": 0.0,
+  "rim_above_floor": 4.4,
+  "notch_w": 18.0,
+  "notch_floor": 0.6
+ },
+ "seat": {
+  "boss_h": 1.4,
+  "boss_chamfer": 0.4,
+  "pocket_depth": 1.8,
+  "clearance": 0.3,
+  "lug_w": 3.6,
+  "lug_out": 0.9,
+  "wall_min": 1.2,
+  "entrance_chamfer": 0.4,
+  "round_boss_r": 3.0
+ },
+ "band_half_width": 13.0,
+ "divs": {
+  "lodivi": {
+   "n": 9,
+   "Rb": 9.2
+  },
+  "tidivi": {
+   "n": 8,
+   "Rb": 9.2
+  },
+  "odivi": {
+   "n": 4,
+   "Rb": 10.2
+  },
+  "cudivi": {
+   "n": 5,
+   "Rb": 9.6
+  },
+  "divis": {
+   "n": 6,
+   "Rb": 9.2
+  },
+  "de": {
+   "n": 7,
+   "Rb": 9.2
+  },
+  "odivi-carrier": {
+   "n": 10,
+   "Rb": 8.8
+  }
+ },
+ "lane": {
+  "wall": 1.2,
+  "wall_h": 2.2,
+  "clear": 0.4,
+  "dock_h": 4.0,
+  "pillar_h": 3.0
+ },
+ "chip": {
+  "w": 12.4,
+  "t": 4.6,
+  "h": 16.0,
+  "foot_w": 10.8,
+  "foot_t": 4.2,
+  "foot_h": 2.2
+ },
+ "colors": {
+  "charcoal": "#1c1f26",
+  "red": "#e0245e",
+  "blue": "#2f7de1",
+  "purple": "#7b3fc4",
+  "orange": "#f08a24",
+  "green": "#4c9a2a",
+  "teal": "#17b5b0",
+  "beige": "#e4cfa3",
+  "white": "#e8e8ee",
+  "gold": "#f2b705",
+  "acid": "#9be31a",
+  "magenta": "#d6249f"
+ }
+}

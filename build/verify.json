@@ -1,0 +1,547 @@
+{
+ "meshes": {
+  "frame": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 7482.04,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    162.4,
+    162.4,
+    4.4
+   ],
+   "facets": 64,
+   "slicer_time": "21m 50s",
+   "slicer_grams": 9.23,
+   "auto_support_max_z": 0.0
+  },
+  "plate-ring-slab": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 19468.8,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    156.0,
+    156.0,
+    0.8
+   ],
+   "facets": 12,
+   "slicer_time": "1h 11m 41s",
+   "slicer_grams": 24.25,
+   "auto_support_max_z": 0.0
+  },
+  "plate-ring-skin": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 6458.62,
+   "bodies": 3,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    126.0,
+    126.0,
+    2.0
+   ],
+   "facets": 8586,
+   "slicer_time": "36m 32s",
+   "slicer_grams": 8.05,
+   "auto_support_max_z": 0.0
+  },
+  "plate-reshape-allowed-slab": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 19468.8,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    156.0,
+    156.0,
+    0.8
+   ],
+   "facets": 12,
+   "slicer_time": "1h 11m 41s",
+   "slicer_grams": 24.25,
+   "auto_support_max_z": 0.0
+  },
+  "plate-reshape-allowed-skin": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 6762.41,
+   "bodies": 3,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    131.43,
+    130.55,
+    2.0
+   ],
+   "facets": 8462,
+   "slicer_time": "38m 6s",
+   "slicer_grams": 8.42,
+   "auto_support_max_z": 0.0
+  },
+  "plate-reshape-refused-slab": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 19468.8,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    156.0,
+    156.0,
+    0.8
+   ],
+   "facets": 12,
+   "slicer_time": "1h 11m 41s",
+   "slicer_grams": 24.25,
+   "auto_support_max_z": 0.0
+  },
+  "plate-reshape-refused-skin": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 6309.29,
+   "bodies": 3,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    126.0,
+    126.96,
+    2.0
+   ],
+   "facets": 8062,
+   "slicer_time": "36m 0s",
+   "slicer_grams": 7.86,
+   "auto_support_max_z": 0.0
+  },
+  "plate-forge-slab": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 19468.8,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    156.0,
+    156.0,
+    0.8
+   ],
+   "facets": 12,
+   "slicer_time": "1h 11m 41s",
+   "slicer_grams": 24.25,
+   "auto_support_max_z": 0.0
+  },
+  "plate-forge-skin": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 7849.38,
+   "bodies": 2,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    149.4,
+    102.8,
+    4.6
+   ],
+   "facets": 428,
+   "slicer_time": "31m 15s",
+   "slicer_grams": 8.04,
+   "auto_support_max_z": 0.0
+  },
+  "div-lodivi": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 3548.58,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    22.06,
+    21.72,
+    31.5
+   ],
+   "facets": 256,
+   "slicer_time": "12m 30s",
+   "slicer_grams": 2.32,
+   "auto_support_max_z": 1.6
+  },
+  "div-tidivi": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 8277.64,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    22.91,
+    22.91,
+    37.0
+   ],
+   "facets": 658,
+   "slicer_time": "18m 43s",
+   "slicer_grams": 4.46,
+   "auto_support_max_z": 1.4
+  },
+  "div-odivi": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 3449.19,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    14.42,
+    14.42,
+    34.0
+   ],
+   "facets": 212,
+   "slicer_time": "19m 32s",
+   "slicer_grams": 3.24,
+   "auto_support_max_z": 0.2
+  },
+  "div-odivi-carrier": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 4310.23,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    20.4,
+    19.4,
+    19.0
+   ],
+   "facets": 424,
+   "slicer_time": "12m 34s",
+   "slicer_grams": 2.63,
+   "auto_support_max_z": 0.2
+  },
+  "div-cudivi": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 3131.99,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    29.6,
+    18.13,
+    33.0
+   ],
+   "facets": 144,
+   "slicer_time": "13m 19s",
+   "slicer_grams": 2.27,
+   "auto_support_max_z": 0.2
+  },
+  "div-de": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 4684.4,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    19.98,
+    18.46,
+    38.9
+   ],
+   "facets": 240,
+   "slicer_time": "18m 4s",
+   "slicer_grams": 2.98,
+   "auto_support_max_z": 1.4
+  },
+  "div-divis": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 5788.05,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    19.2,
+    16.63,
+    33.0
+   ],
+   "facets": 584,
+   "slicer_time": "16m 40s",
+   "slicer_grams": 3.53,
+   "auto_support_max_z": 0.2
+  },
+  "div-dedivi": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 2641.12,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    28.33,
+    12.4,
+    42.0
+   ],
+   "facets": 2296,
+   "slicer_time": "31m 17s",
+   "slicer_grams": 3.37,
+   "auto_support_max_z": 1.4
+  },
+  "chip-print": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 721.65,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    12.4,
+    4.6,
+    18.2
+   ],
+   "facets": 52,
+   "slicer_time": "9m 48s",
+   "slicer_grams": 0.92,
+   "auto_support_max_z": 0.0
+  },
+  "token-spark": {
+   "watertight": true,
+   "winding_consistent": true,
+   "volume_mm3": 159.1,
+   "bodies": 1,
+   "fc_self_intersections": false,
+   "fc_non_manifold": false,
+   "occt_valid": true,
+   "bbox_mm": [
+    15.0,
+    15.0,
+    3.0
+   ],
+   "facets": 28,
+   "slicer_time": "1m 39s",
+   "slicer_grams": 0.21,
+   "auto_support_max_z": 0.0
+  }
+ },
+ "fit": {
+  "ring/tidivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "ring/lodivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "ring/odivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "ring/cudivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "ring/divis": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "ring/de": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "ring/odivi-carrier": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "ring/dedivi": {
+   "overlap_mm3": 0.0,
+   "chord_mm": 18.334
+  },
+  "reshape-allowed/tidivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-allowed/lodivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-allowed/odivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-allowed/cudivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-allowed/divis": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-allowed/de": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-allowed/odivi-carrier": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-allowed/dedivi": {
+   "overlap_mm3": 0.0,
+   "chord_mm": 18.334
+  },
+  "reshape-refused/tidivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-refused/lodivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-refused/odivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-refused/cudivi": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-refused/divis": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-refused/de": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-refused/odivi-carrier": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "reshape-refused/dedivi": {
+   "overlap_mm3": 9.9416,
+   "chord_mm": 16.051
+  },
+  "forge/odivi-carrier": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "forge/de": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "forge/de/bay": {
+   "overlap_mm3": 0.0,
+   "free_at_0_25": true,
+   "blocked_at_0_50": true
+  },
+  "frame/ring": {
+   "overlap_mm3": 0.0,
+   "side_clearance_mm": 0.4
+  },
+  "frame/reshape-allowed": {
+   "overlap_mm3": 0.0,
+   "side_clearance_mm": 0.4
+  },
+  "frame/reshape-refused": {
+   "overlap_mm3": 0.0,
+   "side_clearance_mm": 0.4
+  },
+  "frame/forge": {
+   "overlap_mm3": 0.0,
+   "side_clearance_mm": 0.4
+  },
+  "chip/dock": {
+   "overlap_mm3": 0.0
+  }
+ },
+ "laws": {
+  "lock": {
+   "chord_mm": {
+    "base": 18.334,
+    "allowed": 18.334,
+    "refused": 16.051
+   },
+   "engine_verdicts": {
+    "base": "BASE",
+    "allowed": "ACCEPTED",
+    "refused": "REFUSED"
+   },
+   "engine_reason_refused": "relationship",
+   "misfit_refused_mm": 2.283,
+   "clearance_mm": 0.3
+  },
+  "forge_contact": {
+   "engine_stop_x": -10.0016,
+   "first_mesh_contact_x": -10.0016,
+   "note": "bodies bulge wider than their bases, so the printed pieces touch slightly before the engine's circles"
+  }
+ },
+ "keys": {
+  "nesting_pairs": [
+   [
+    "lodivi",
+    "divis"
+   ],
+   [
+    "lodivi",
+    "odivi-carrier"
+   ],
+   [
+    "tidivi",
+    "odivi"
+   ],
+   [
+    "tidivi",
+    "divis"
+   ],
+   [
+    "tidivi",
+    "odivi-carrier"
+   ]
+  ],
+  "note": "(a, b): a's pocket can swallow b's boss at some rotation, so a could sit (loosely) on b's seat",
+  "clearance_mm": 0.3
+ }
+}
